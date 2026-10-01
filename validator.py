@@ -1,7 +1,7 @@
 
 
 
-que=[qu1,qu2,qu3,qu4]
+
 
 def validator(all_quiz):
 
