@@ -20,6 +20,8 @@ StudySprint is a Streamlit app (shown in the UI as **Study Parse**) that helps y
   - `streamlit`
   - `wikipedia-api`
   - `ollama`
+  - `wikipedia`
+  - `re`
 
 ## Installation
 
